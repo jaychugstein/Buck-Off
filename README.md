@@ -11,9 +11,12 @@ By **Jay Chugstein** (jaychugstein) · MIT License · Arduboy FX / FX-C (uses th
 ## Get it
 
 - **In your browser:** [play it now](https://jaychugstein.github.io/Buck-Off/) (works on phones too)
-- **On your Arduboy FX or FX-C:** get the `.arduboy` file from [Releases](https://github.com/jaychugstein/Buck-Off/releases/latest)
+- **On your Arduboy, the easy way:** [open this page and click once](https://jaychugstein.github.io/Arduboy-Collection/). It puts all 15 of my games on an FX or FX-C, this one included, and replaces what's on there now
+- **Just this game, on an Arduboy FX-C** (USB-C socket): [download BuckOff-FX-C.arduboy](https://github.com/jaychugstein/Buck-Off/raw/main/release/BuckOff-FX-C.arduboy)
+- **Just this game, on an Arduboy FX** (micro USB socket): get BuckOff.arduboy from [Releases](https://github.com/jaychugstein/Buck-Off/releases/latest)
+- To put a download on, open the [Arduboy Web Flasher](https://bateske.github.io/ArduboyWebFlasher/) in Chrome or Edge and pick the file
 - **On your POOM:** [install it from this page](https://jaychugstein.github.io/POOM-Apps/#arduboy)
-- **All 15 of my games at once:** [The Jay Chugstein Collection](https://github.com/jaychugstein/Arduboy-Collection)
+- **All 15 of my games together:** [The Jay Chugstein Collection](https://github.com/jaychugstein/Arduboy-Collection)
 
 ![](images/screenshot1.png) ![](images/screenshot2.png)
 ![](images/screenshot3.png) ![](images/screenshot4.png)
@@ -75,9 +78,9 @@ and the controls screen shows them that way.
 
 ## Install
 
-Load `release/BuckOff.arduboy` with any FX-aware uploader (for example the
+Load `release/BuckOff.arduboy` (FX) or `release/BuckOff-FX-C.arduboy` (FX-C) with any FX-aware uploader (for example the
 Arduboy Web Flasher or the Arduboy-Python-Utilities), or the `.hex` together
-with `release/BuckOff-fxdata.bin`.
+with `release/BuckOff-fxdata.bin` (these loose files are for the FX).
 
 The game is built with `ARDUBOY_NO_USB` to save space, like most cart games:
 to upload something else afterwards, press reset when the uploader asks.
